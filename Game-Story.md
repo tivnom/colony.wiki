@@ -1,1 +1,2 @@
-Welcome to the colony wiki!
+1. World
+
