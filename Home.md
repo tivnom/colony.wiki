@@ -1,1 +1,1 @@
-Welcome to the colony wiki!
+http://www.paladinstudios.com/2012/08/06/how-to-write-a-good-game-story-and-get-filthy-rich/
